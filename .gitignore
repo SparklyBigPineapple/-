@@ -1,0 +1,16 @@
+node_modules
+dist
+data
+.release
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+!.env.example
+.DS_Store
+.codex-*
+.e2e-*/
+.stage4-*/
+ui-audit-*/
+ui-regression-*/
